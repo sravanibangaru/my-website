@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML & CSS Skill Test</title>
+  <style>
+    /* General reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Body styling */
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f9ff;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    /* Container styling */
+    .container {
+      background-color: #ffffff;
+      padding: 30px 25px;
+      border-radius: 12px;
+      max-width: 600px;
+      width: 100%;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Heading */
+    .container h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    /* Each question block */
+    .question {
+      margin-bottom: 20px;
+    }
+
+    .question p {
+      font-weight: bold;
+      margin-bottom: 8px;
+      color: #444;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: #555;
+    }
+
+    /* Submit button styling */
+    .submit-btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background-color: #007bff;
+      color: #fff;
+      font-size: 16px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .submit-btn:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>HTML & CSS Skill Test</h2>
+    <form id="quiz-form">
+      <div class="question">
+        <p>1. What does HTML stand for?</p>
+        <label><input type="radio" name="q1"> Hyper Text Markup Language</label>
+        <label><input type="radio" name="q1"> Home Tool Markup Language</label>
+        <label><input type="radio" name="q1"> Hyperlinks and Text Mark Language</label>
+      </div>
+
+      <div class="question">
+        <p>2. Which HTML element is used for the largest heading?</p>
+        <label><input type="radio" name="q2"> &lt;heading&gt;</label>
+        <label><input type="radio" name="q2"> &lt;h6&gt;</label>
+        <label><input type="radio" name="q2"> &lt;h1&gt;</label>
+      </div>
+
+      <div class="question">
+        <p>3. Which property is used to change the background color in CSS?</p>
+        <label><input type="radio" name="q3"> bgcolor</label>
+        <label><input type="radio" name="q3"> background-color</label>
+        <label><input type="radio" name="q3"> color-background</label>
+      </div>
+
+      <div class="question">
+        <p>4. What is the correct HTML element for inserting a line break?</p>
+        <label><input type="radio" name="q4"> &lt;br&gt;</label>
+        <label><input type="radio" name="q4"> &lt;break&gt;</label>
+        <label><input type="radio" name="q4"> &lt;lb&gt;</label>
+      </div>
+
+      <div class="question">
+        <p>5. Which tag is used to create a hyperlink in HTML?</p>
+        <label><input type="radio" name="q5"> &lt;a&gt;</label>
+        <label><input type="radio" name="q5"> &lt;link&gt;</label>
+        <label><input type="radio" name="q5"> &lt;href&gt;</label>
+      </div>
+
+      <div class="question">
+        <p>6. Which CSS property controls the text size?</p>
+        <label><input type="radio" name="q6"> text-size</label>
+        <label><input type="radio" name="q6"> font-style</label>
+        <label><input type="radio" name="q6"> font-size</label>
+      </div>
+
+      <div class="question">
+        <p>7. Which HTML tag is used to define an unordered list?</p>
+        <label><input type="radio" name="q7"> &lt;ol&gt;</label>
+        <label><input type="radio" name="q7"> &lt;ul&gt;</label>
+        <label><input type="radio" name="q7"> &lt;li&gt;</label>
+      </div>
+
+      <div class="question">
+        <p>8. Which CSS property is used to align text to the center?</p>
+        <label><input type="radio" name="q8"> text-align</label>
+        <label><input type="radio" name="q8"> align</label>
+        <label><input type="radio" name="q8"> text-center</label>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Test</button>
+    </form>
+  </div>
+
+</body>
+</html>

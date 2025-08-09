@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Result Page</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #e6f2ff;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: white;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .input-box {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .input-box input {
+      padding: 10px;
+      width: 250px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .input-box button {
+      padding: 10px 15px;
+      margin-left: 10px;
+      border: none;
+      border-radius: 5px;
+      background-color: #007bff;
+      color: white;
+      cursor: pointer;
+    }
+
+    .input-box button.reset {
+      background-color: #dc3545;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px 10px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    th {
+      background-color: #ffc107;
+      color: #000;
+    }
+
+    .grade-summary {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      background-color: #f8f9fa;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .grade-summary div {
+      text-align: center;
+    }
+
+    .grade-summary h4 {
+      margin-bottom: 10px;
+      background-color: #007bff;
+      color: white;
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+    .grade-summary p {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background-color: white;
+      border-top: 1px solid #ccc;
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 0;
+    }
+
+    .bottom-nav div {
+      text-align: center;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Examination Results</h2>
+
+    <div class="input-box">
+      <input type="text" placeholder="Enter Roll Number" />
+      <button type="button">Submit</button>
+      <button type="button" class="reset">Reset</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>S.No</th>
+          <th>Code</th>
+          <th>Subject</th>
+          <th>Ch1</th>
+          <th>Credits Exclude</th>
+          <th>Credits</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>23BHT212</td><td>Statistical Methods</td><td>A</td><td>0</td><td>3.00</td><td>P</td></tr>
+        <tr><td>2</td><td>23CAT203</td><td>Object Oriented Programming</td><td>B</td><td>0</td><td>3.00</td><td>P</td></tr>
+        <tr><td>3</td><td>23CDT201</td><td>Fundamentals of Data Science</td><td>A</td><td>0</td><td>3.00</td><td>P</td></tr>
+        <tr><td>4</td><td>23CAT205</td><td>Data Mining</td><td>A</td><td>0</td><td>3.00</td><td>P</td></tr>
+        <tr><td>5</td><td>23CST205</td><td>Operating Systems</td><td>C</td><td>0</td><td>2.00</td><td>P</td></tr>
+        <tr><td>6</td><td>23ESL209</td><td>Advanced Coding Lab - I</td><td>B</td><td>0</td><td>1.50</td><td>P</td></tr>
+        <tr><td>7</td><td>23CAL202</td><td>OOP through Java Lab</td><td>A</td><td>0</td><td>1.50</td><td>P</td></tr>
+        <tr><td>8</td><td>23CDL201</td><td>DataScience Lab</td><td>A</td><td>0</td><td>1.50</td><td>P</td></tr>
+        <tr><td>9</td><td>23CDS205</td><td>Skill Enhancement Course-II</td><td>A</td><td>0</td><td>1.50</td><td>P</td></tr>
+        <tr><td>10</td><td>23BHT208</td><td>Design Thinking</td><td>B</td><td>0</td><td>2.00</td><td>P</td></tr>
+      </tbody>
+    </table>
+
+    <div class="grade-summary">
+      <div>
+        <h4>S.G.P.A</h4>
+        <p>8.53</p>
+      </div>
+      <div>
+        <h4>C.G.P.A</h4>
+        <p>7.98</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-nav">
+    <div>
+      <img src="https://img.icons8.com/ios-filled/24/home.png" alt="Home" /><br>Home
+    </div>
+    <div>
+      <img src="https://img.icons8.com/ios-filled/24/controller.png" alt="Games" /><br>Games
+    </div>
+    <div>
+      <img src="https://img.icons8.com/ios-filled/24/calendar.png" alt="Tabs" /><br>Tabs
+    </div>
+    <div>
+      <img src="https://img.icons8.com/ios-filled/24/menu.png" alt="Menu" /><br>Menu
+    </div>
+  </div>
+
+</body>
+</html>
